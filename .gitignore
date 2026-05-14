@@ -1,6 +1,7 @@
 *.prof
 *.test
 *.swp
+*.txt
 /bin/
 cover.out
 cover-*.out
@@ -9,4 +10,4 @@ cover-*.out
 /bbolt
 /cmd/bbolt/bbolt
 .DS_Store
-
+/.vscode
